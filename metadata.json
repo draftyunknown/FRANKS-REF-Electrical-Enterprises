@@ -1,0 +1,8 @@
+{
+  "name": "Franks Refrigeration & Electrical",
+  "description": "A high-end, interactive web application for Franks Refrigeration & Electrical Enterprises LTD, featuring energy calculators, AI-powered service assistance, and a modern service portal.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
